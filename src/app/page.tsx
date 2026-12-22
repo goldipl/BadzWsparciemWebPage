@@ -1,8 +1,6 @@
 import Image from "next/image";
 import {
-  ArrowDown,
   ArrowRight,
-  BookOpen,
   Ear,
   Flag,
   GraduationCap,
@@ -12,7 +10,6 @@ import {
   MapPin,
   Megaphone,
   MessageCircle,
-  Phone,
   Share2,
   ShieldCheck,
   ShoppingBag,
@@ -21,9 +18,9 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { HelplineCard } from "@/components/HelplineCard";
-import { ButtonLink, Eyebrow, IconBadge, Section, SectionHeading } from "@/components/ui";
-import { coordinators, helpline } from "@/lib/site";
-import heroPhoto from "@/assets/img/rodzenstwo-1.webp";
+import { HomeHero } from "@/components/HomeHero";
+import { ButtonLink, IconBadge, Section, SectionHeading } from "@/components/ui";
+import { coordinators } from "@/lib/site";
 import lambdaLogo from "@/assets/logos/lambdalogo.png";
 import techsoupLogo from "@/assets/logos/techsoup.png";
 
@@ -154,61 +151,7 @@ const react: { icon: LucideIcon; title: string; body: string }[] = [
 export default function HomePage() {
   return (
     <>
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-linear-to-br from-white via-brand-50/70 to-mint-50/70">
-        <div className="pointer-events-none absolute -top-40 -left-40 size-[34rem] rounded-full bg-sky-200/50 blur-3xl" />
-        <div className="pointer-events-none absolute top-40 -right-40 size-[30rem] rounded-full bg-mint-300/30 blur-3xl" />
-
-        <div className="container-page relative grid items-center gap-8 pt-14 lg:grid-cols-[1.1fr_1fr] lg:pt-8">
-          <div className="lg:py-20">
-            <Eyebrow>Kampania dla rodzeństwa osób LGBT+</Eyebrow>
-            <h1 className="mt-6 text-5xl leading-[0.98] sm:text-6xl lg:text-7xl">
-              Bądź <span className="text-gradient">wsparciem</span>
-            </h1>
-            <p className="mt-6 text-2xl font-bold tracking-tight text-ink-800 sm:text-3xl">
-              Zawsze stoję za Tobą murem.
-            </p>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink-600">
-              Przyjazna przestrzeń dla rodzeństwa osób LGBT+. Podpowiadamy, jak zrozumieć potrzeby brata lub siostry,
-              dać mu/jej odpowiednie wsparcie, a kiedy sytuacja tego wymaga – <strong>zareagować!</strong>
-            </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <ButtonLink href="#zrozum">
-                Jak mogę pomóc?
-                <ArrowDown className="size-4" aria-hidden />
-              </ButtonLink>
-              <ButtonLink href="/kompendium-wiedzy/" variant="secondary">
-                <BookOpen className="size-4 text-brand-600" aria-hidden />
-                Kompendium wiedzy
-              </ButtonLink>
-            </div>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-lg self-end">
-            <div className="bg-brand-gradient absolute inset-x-4 top-20 bottom-0 rounded-t-[12rem]" />
-            <div className="absolute inset-x-4 top-20 bottom-0 rounded-t-[12rem] bg-[radial-gradient(circle_at_30%_15%,rgb(255_255_255/0.4),transparent_55%)]" />
-            <Image
-              src={heroPhoto}
-              alt="Troje uśmiechniętych młodych ludzi – rodzeństwo obejmujące się nawzajem"
-              priority
-              className="relative h-auto w-full"
-              sizes="(min-width: 1024px) 32rem, 90vw"
-            />
-            <a
-              href={`tel:${helpline.tel}`}
-              className="card animate-float absolute bottom-8 -left-2 flex items-center gap-3 p-4 pr-6 sm:-left-10"
-            >
-              <span className="grid size-11 place-items-center rounded-xl bg-mint-50 text-mint-600 ring-1 ring-mint-100">
-                <Phone className="size-5" aria-hidden />
-              </span>
-              <span>
-                <span className="block text-xs font-semibold text-ink-500">Telefon Zaufania</span>
-                <span className="block font-extrabold text-ink-900">{helpline.display}</span>
-              </span>
-            </a>
-          </div>
-        </div>
-      </section>
+      <HomeHero />
 
       {/* COMING OUT */}
       <Section>
