@@ -27,27 +27,12 @@ export function Section({
   );
 }
 
-export function Eyebrow({ children, dark = false }: { children: ReactNode; dark?: boolean }) {
-  return (
-    <span
-      className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-bold tracking-wider uppercase ${
-        dark ? "bg-white/10 text-mint-300 ring-1 ring-white/15" : "bg-brand-50 text-brand-700 ring-1 ring-brand-100"
-      }`}
-    >
-      <span className={`size-1.5 rounded-full ${dark ? "bg-mint-300" : "bg-mint-500"}`} />
-      {children}
-    </span>
-  );
-}
-
 export function SectionHeading({
-  eyebrow,
   title,
   children,
   align = "left",
   dark = false,
 }: {
-  eyebrow?: string;
   title: ReactNode;
   children?: ReactNode;
   align?: "left" | "center";
@@ -55,8 +40,7 @@ export function SectionHeading({
 }) {
   return (
     <div className={`max-w-3xl ${align === "center" ? "mx-auto text-center" : ""}`}>
-      {eyebrow && <Eyebrow dark={dark}>{eyebrow}</Eyebrow>}
-      <h2 className={`mt-5 text-3xl sm:text-4xl lg:text-5xl ${dark ? "text-white" : ""}`}>{title}</h2>
+      <h2 className={`text-3xl sm:text-4xl lg:text-5xl ${dark ? "text-white" : ""}`}>{title}</h2>
       {children && (
         <div className={`mt-5 text-lg leading-relaxed ${dark ? "text-sky-100/75" : "text-ink-600"}`}>{children}</div>
       )}

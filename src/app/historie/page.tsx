@@ -22,7 +22,6 @@ export default function HistoriePage() {
   return (
     <>
       <PageHero
-        eyebrow="Historie nieheteronormatywne"
         title={
           <>
             Historie <span className="text-gradient">z życia wzięte</span>
@@ -38,7 +37,7 @@ export default function HistoriePage() {
       </PageHero>
 
       <Section>
-        <SectionHeading eyebrow="Wasze historie" title="Jak rodzeństwo pokazało, co znaczy bezpiecznie być sobą" />
+        <SectionHeading title="Jak rodzeństwo pokazało, co znaczy bezpiecznie być sobą" />
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           {stories.map((s) => (
             <figure key={s.author} className="card relative p-8 sm:p-10">

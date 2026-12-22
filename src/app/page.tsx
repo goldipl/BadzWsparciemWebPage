@@ -157,7 +157,7 @@ export default function HomePage() {
       <Section>
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
           <div>
-            <SectionHeading eyebrow="Coming out" title="Czym jest coming out i czemu jest ważny?" />
+            <SectionHeading title="Czym jest coming out i czemu jest ważny?" />
             <blockquote className="mt-8 border-l-4 border-mint-400 pl-5 text-xl font-bold text-ink-800">
               Bądź, wspieraj, ale <span className="text-gradient">niczego nie przyspieszaj!</span>
             </blockquote>
@@ -187,7 +187,7 @@ export default function HomePage() {
         <div className="pointer-events-none absolute -top-40 left-1/4 size-[32rem] rounded-full bg-brand-600/30 blur-3xl" />
         <div className="pointer-events-none absolute -right-20 -bottom-40 size-[28rem] rounded-full bg-mint-500/20 blur-3xl" />
         <div className="relative">
-          <SectionHeading eyebrow="Fakty" title="Sytuacja osób LGBT+ w Polsce" dark>
+          <SectionHeading title="Sytuacja osób LGBT+ w Polsce" dark>
             Twoje wsparcie naprawdę ma znaczenie. Oto, z czym na co dzień mierzą się osoby nieheteronormatywne.
           </SectionHeading>
 
@@ -231,7 +231,7 @@ export default function HomePage() {
 
       {/* ZROZUM */}
       <Section id="zrozum" tone="tint">
-        <SectionHeading eyebrow="Krok 1" title={<>Zrozum</>}>
+        <SectionHeading title={<>Zrozum</>}>
           Twoje emocje są ważne – i Twoje rodzeństwo też. Kilka rzeczy, o których warto pamiętać.
         </SectionHeading>
 
@@ -266,7 +266,7 @@ export default function HomePage() {
 
       {/* REAGUJ */}
       <Section id="reaguj">
-        <SectionHeading eyebrow="Krok 2" title="Reaguj">
+        <SectionHeading title="Reaguj">
           Czyny znaczą więcej niż słowa. Twoje nieheteronormatywne rodzeństwo może teraz bardzo potrzebować brata lub
           siostry, na których może polegać. W jaki sposób możesz pomóc?
         </SectionHeading>
@@ -307,7 +307,7 @@ export default function HomePage() {
           <div className="card mx-auto grid size-56 place-items-center p-6">
             <Image src={lambdaLogo} alt="Logo Stowarzyszenia Lambda Warszawa" className="h-auto w-full" />
           </div>
-          <SectionHeading eyebrow="Organizator" title="O Lambdzie Warszawa">
+          <SectionHeading title="O Lambdzie Warszawa">
             <p>
               Organizatorem kampanii jest Stowarzyszenie Lambda Warszawa – najstarsza w Polsce organizacja działająca
               na rzecz gejów, lesbijek, osób biseksualnych i transpłciowych. Stowarzyszenie oferuje pomoc

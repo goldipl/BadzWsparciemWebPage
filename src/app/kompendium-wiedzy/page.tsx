@@ -98,7 +98,7 @@ function TermCard({ term, def }: { term: string; def: string }) {
 export default function KompendiumPage() {
   return (
     <>
-      <PageHero eyebrow="Kompendium wiedzy" title={<>Słowa, które pomagają <span className="text-gradient">zrozumieć</span></>}>
+      <PageHero title={<>Słowa, które pomagają <span className="text-gradient">zrozumieć</span></>}>
         <p>
           Sprawdź, ile wiesz na temat tęczowej społeczności. Przypominamy znaczenie skrótu LGBT+ i przybliżamy pojęcia
           dotyczące płci i seksualności człowieka. Pamiętaj – nie musisz się wstydzić swojej niewiedzy. Ważne, żeby
@@ -118,7 +118,7 @@ export default function KompendiumPage() {
             />
           </div>
           <div>
-            <SectionHeading eyebrow="Na początek" title="Podstawowe pojęcia" />
+            <SectionHeading title="Podstawowe pojęcia" />
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink-600">
               <p>
                 <strong>Orientacja psychoseksualna</strong> to część Twojej tożsamości, która mówi o tym, kto Cię
@@ -141,7 +141,7 @@ export default function KompendiumPage() {
       </Section>
 
       <Section tone="tint">
-        <SectionHeading eyebrow="Słowniczek" title="Nieheteronormatywny słowniczek" />
+        <SectionHeading title="Nieheteronormatywny słowniczek" />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {glossary.map((g) => (
             <TermCard key={g.term} {...g} />
@@ -156,7 +156,7 @@ export default function KompendiumPage() {
       </Section>
 
       <Section>
-        <SectionHeading eyebrow="Warto wiedzieć" title="Określenia również warte zapamiętania" />
+        <SectionHeading title="Określenia również warte zapamiętania" />
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           {worthKnowing.map((g) => (
             <TermCard key={g.term} {...g} />
@@ -165,7 +165,7 @@ export default function KompendiumPage() {
       </Section>
 
       <Section tone="tint">
-        <SectionHeading eyebrow="Dowiedz się więcej" title="Przydatne publikacje">
+        <SectionHeading title="Przydatne publikacje">
           Wciąż czujesz głód wiedzy? Zerknij na listę publikacji o tęczowej tematyce.
         </SectionHeading>
         <div className="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">

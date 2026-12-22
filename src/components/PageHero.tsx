@@ -1,15 +1,12 @@
 import Image, { type StaticImageData } from "next/image";
 import type { ReactNode } from "react";
-import { Eyebrow } from "./ui";
 
 export function PageHero({
-  eyebrow,
   title,
   children,
   image,
   imageAlt = "",
 }: {
-  eyebrow: string;
   title: ReactNode;
   children?: ReactNode;
   image?: StaticImageData;
@@ -26,8 +23,7 @@ export function PageHero({
         }`}
       >
         <div className={image ? "lg:py-16" : "max-w-3xl"}>
-          <Eyebrow>{eyebrow}</Eyebrow>
-          <h1 className="mt-6 text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">{title}</h1>
+          <h1 className="text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">{title}</h1>
           {children && <div className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-600">{children}</div>}
         </div>
 
