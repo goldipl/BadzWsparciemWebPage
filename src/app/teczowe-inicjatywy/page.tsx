@@ -104,7 +104,6 @@ export default function InicjatywyPage() {
   return (
     <>
       <PageHero
-        eyebrow="Tęczowe inicjatywy"
         title={
           <>
             Różnorodność, która <span className="text-gradient">działa</span>
@@ -118,7 +117,7 @@ export default function InicjatywyPage() {
       </PageHero>
 
       <Section>
-        <SectionHeading eyebrow="Organizacje w Polsce" title="Poznaj tych, którzy wspierają">
+        <SectionHeading title="Poznaj tych, którzy wspierają">
           Osoby z tęczowej społeczności i ich sojusznicy/sojuszniczki tworzą organizacje wspierające osoby LGBT+.
         </SectionHeading>
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -147,7 +146,7 @@ export default function InicjatywyPage() {
       </Section>
 
       <Section tone="tint">
-        <SectionHeading eyebrow="Wydarzenia" title="Inne inicjatywy" />
+        <SectionHeading title="Inne inicjatywy" />
         <div className="mt-12 grid gap-5 lg:grid-cols-3">
           {initiatives.map(({ icon: Icon, title, text }) => (
             <article key={title} className="card p-7">
@@ -164,7 +163,7 @@ export default function InicjatywyPage() {
       <Section>
         <div className="grid gap-14 lg:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="Online" title="Strony internetowe">
+            <SectionHeading title="Strony internetowe">
               Chcesz pogłębić wiedzę? Zajrzyj na te strony.
             </SectionHeading>
             <ul className="mt-10 space-y-3">
@@ -191,7 +190,7 @@ export default function InicjatywyPage() {
           </div>
 
           <div>
-            <SectionHeading eyebrow="Na wieczór" title="Filmy i seriale">
+            <SectionHeading title="Filmy i seriale">
               Spędź czas miło i pożytecznie z produkcjami o tęczowej tematyce.
             </SectionHeading>
             <div className="relative mt-10 overflow-hidden rounded-3xl bg-ink-900 p-8">

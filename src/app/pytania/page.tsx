@@ -73,7 +73,6 @@ export default function PytaniaPage() {
   return (
     <>
       <PageHero
-        eyebrow="Wasze pytania i odpowiedzi"
         title={
           <>
             Pytania, które <span className="text-gradient">warto zadać</span>
