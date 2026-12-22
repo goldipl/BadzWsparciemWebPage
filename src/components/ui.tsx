@@ -64,13 +64,14 @@ export function SectionHeading({
   );
 }
 
-type ButtonVariant = "primary" | "secondary" | "light";
+type ButtonVariant = "primary" | "secondary" | "light" | "ghost";
 
 const buttonClasses: Record<ButtonVariant, string> = {
   primary:
     "bg-brand-gradient text-white shadow-lg shadow-brand-600/25 hover:shadow-xl hover:shadow-brand-600/30 hover:-translate-y-0.5",
   secondary: "bg-white text-ink-900 ring-1 ring-brand-100 hover:ring-brand-300 hover:-translate-y-0.5",
   light: "bg-white text-brand-700 shadow-lg shadow-ink-900/10 hover:-translate-y-0.5",
+  ghost: "text-white ring-1 ring-white/40 hover:bg-white/10 hover:ring-white/70",
 };
 
 export function ButtonLink({
