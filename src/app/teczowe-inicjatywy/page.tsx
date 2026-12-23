@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ArrowUpRight, Clapperboard, Film, Flag, Globe, School, Sparkles } from "lucide-react";
+import { ArrowUpRight, Clapperboard, Film, Flag, Globe, MapPin, School } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { IconBadge, Section, SectionHeading } from "@/components/ui";
 import lambda from "@/assets/logos/lambda_teczowe.png";
@@ -211,7 +211,7 @@ export default function InicjatywyPage() {
 
       <Section tone="tint" className="!py-16">
         <div className="flex flex-col items-center gap-4 text-center">
-          <Sparkles className="size-8 text-brand-500" aria-hidden />
+          <MapPin className="size-8 text-brand-500" aria-hidden />
           <p className="max-w-2xl text-xl font-bold text-ink-900 sm:text-2xl">
             Poszukaj lokalnych inicjatyw w swojej miejscowości. A jeśli ich nie ma… może czas pomyśleć o swojej?
           </p>

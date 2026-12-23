@@ -64,7 +64,12 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    /*
+     * Dokładnie wysokość przyklejonego nagłówka (pasek 0,25rem + 4,5rem + 1px obramowania).
+     * Next.js uznaje początek nowej podstrony za widoczny dopiero poniżej tego odstępu –
+     * przy większej wartości „szukał” niższej sekcji i podstrona otwierała się pod hero.
+     */
+    scroll-padding-top: calc(4.75rem + 1px);
   }
 
   body {

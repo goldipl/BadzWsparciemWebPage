@@ -10,10 +10,10 @@ import {
   MapPin,
   Megaphone,
   MessageCircle,
+  MessageCircleHeart,
   Share2,
   ShieldCheck,
   ShoppingBag,
-  Sparkles,
   Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -288,7 +288,7 @@ export default function HomePage() {
             </article>
           ))}
           <article className="bg-brand-gradient flex flex-col justify-between rounded-3xl p-7 text-white sm:col-span-2 lg:col-span-2">
-            <Sparkles className="size-8" aria-hidden />
+            <MessageCircleHeart className="size-8" aria-hidden />
             <div>
               <h3 className="mt-6 text-xl text-white">Masz swoją historię?</h3>
               <p className="mt-2 leading-relaxed text-white/90">Podziel się nią i zainspiruj innych.</p>
