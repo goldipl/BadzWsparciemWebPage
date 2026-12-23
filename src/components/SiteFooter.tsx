@@ -5,9 +5,9 @@ import { emails, helpline, navItems } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="relative overflow-hidden bg-ink-950 text-sky-100/65">
-      <div className="pointer-events-none absolute -top-40 -right-32 size-96 rounded-full bg-brand-600/25 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-48 -left-24 size-96 rounded-full bg-mint-500/15 blur-3xl" />
+    <footer className="relative overflow-hidden bg-ink-950 text-brand-100/65">
+      <div className="pointer-events-none absolute -top-40 -right-32 size-96 rounded-full bg-brand-600/30 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-48 -left-24 size-96 rounded-full bg-cobalt-600/25 blur-3xl" />
 
       <div className="container-page relative grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="max-w-sm">
@@ -36,14 +36,14 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-3 text-sm">
             <li>
               <a href={`tel:${helpline.tel}`} className="inline-flex items-center gap-2.5 hover:text-white">
-                <Phone className="size-4 text-mint-400" aria-hidden />
+                <Phone className="size-4 text-rainbow-yellow" aria-hidden />
                 {helpline.display}
               </a>
               <p className="mt-1 pl-6.5 text-xs">{helpline.hours}</p>
             </li>
             <li>
               <a href={`mailto:${emails.counseling}`} className="inline-flex items-center gap-2.5 break-all hover:text-white">
-                <Mail className="size-4 shrink-0 text-mint-400" aria-hidden />
+                <Mail className="size-4 shrink-0 text-rainbow-yellow" aria-hidden />
                 {emails.counseling}
               </a>
             </li>

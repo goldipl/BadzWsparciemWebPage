@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ArrowUpRight, Clapperboard, Film, Flag, Globe, School, Sparkles } from "lucide-react";
+import { ArrowUpRight, Clapperboard, Film, Flag, Globe, MapPin, School } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { IconBadge, Section, SectionHeading } from "@/components/ui";
 import lambda from "@/assets/logos/lambda_teczowe.png";
@@ -194,9 +194,9 @@ export default function InicjatywyPage() {
               Spędź czas miło i pożytecznie z produkcjami o tęczowej tematyce.
             </SectionHeading>
             <div className="relative mt-10 overflow-hidden rounded-3xl bg-ink-900 p-8">
-              <div className="pointer-events-none absolute -top-16 -right-16 size-56 rounded-full bg-brand-500/40 blur-3xl" />
-              <div className="pointer-events-none absolute -bottom-20 -left-10 size-56 rounded-full bg-mint-500/25 blur-3xl" />
-              <Film className="relative size-8 text-sky-300" aria-hidden />
+              <div className="pointer-events-none absolute -top-16 -right-16 size-56 rounded-full bg-brand-600/45 blur-3xl" />
+              <div className="pointer-events-none absolute -bottom-20 -left-10 size-56 rounded-full bg-cobalt-600/35 blur-3xl" />
+              <Film className="relative size-8 text-rainbow-yellow" aria-hidden />
               <ul className="relative mt-6 flex flex-wrap gap-2.5">
                 {films.map((f) => (
                   <li key={f} className="rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/15">
@@ -211,7 +211,7 @@ export default function InicjatywyPage() {
 
       <Section tone="tint" className="!py-16">
         <div className="flex flex-col items-center gap-4 text-center">
-          <Sparkles className="size-8 text-mint-500" aria-hidden />
+          <MapPin className="size-8 text-brand-500" aria-hidden />
           <p className="max-w-2xl text-xl font-bold text-ink-900 sm:text-2xl">
             Poszukaj lokalnych inicjatyw w swojej miejscowości. A jeśli ich nie ma… może czas pomyśleć o swojej?
           </p>

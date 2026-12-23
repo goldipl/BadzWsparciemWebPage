@@ -18,7 +18,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-brand-100/70 bg-white/80 backdrop-blur-xl">
-      <div className="bg-brand-gradient h-1" />
+      <div className="bg-rainbow h-1" />
       <div className="container-page flex h-18 items-center justify-between gap-6">
         <Logo />
 

@@ -1,12 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Montserrat, Plus_Jakarta_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin", "latin-ext"],
   variable: "--font-jakarta",
+  display: "swap",
+});
+
+// Krój logotypu i tęczowych napisów (pierwotna identyfikacja kampanii) – tylko grube odmiany.
+const montserrat = Montserrat({
+  subsets: ["latin", "latin-ext"],
+  weight: ["800", "900"],
+  variable: "--font-montserrat",
   display: "swap",
 });
 
@@ -25,12 +34,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1d56f0",
+  themeColor: "#622eab",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pl" className={jakarta.variable}>
+    // data-scroll-behavior: przy zmianie podstrony Next.js przewija bez animacji (płynne zostaje dla kotwic #).
+    <html lang="pl" className={`${jakarta.variable} ${montserrat.variable}`} data-scroll-behavior="smooth">
       <body className="flex min-h-dvh flex-col">
         <a
           href="#tresc"
@@ -38,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Przejdź do treści
         </a>
+        <ScrollToTop />
         <SiteHeader />
         <main id="tresc" className="flex-1">
           {children}

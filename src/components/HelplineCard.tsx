@@ -3,9 +3,9 @@ import { emails, helpline } from "@/lib/site";
 
 export function HelplineCard({ title = "Telefon Zaufania", children }: { title?: string; children?: React.ReactNode }) {
   return (
-    <div className="bg-brand-gradient relative overflow-hidden rounded-[2rem] p-8 text-white shadow-2xl shadow-brand-600/25 sm:p-12">
+    <div className="bg-brand-gradient relative overflow-hidden rounded-[2rem] p-8 text-white shadow-2xl shadow-brand-700/25 sm:p-12">
       <div className="pointer-events-none absolute -top-20 -right-20 size-72 rounded-full bg-white/15 blur-2xl" />
-      <div className="pointer-events-none absolute -bottom-24 left-1/3 size-72 rounded-full bg-mint-300/30 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-24 left-1/3 size-72 rounded-full bg-rainbow-violet/35 blur-3xl" />
 
       <div className="relative grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
         <div>
