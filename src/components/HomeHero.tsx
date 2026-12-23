@@ -28,7 +28,7 @@ const slides: Slide[] = [
     label: "Wspieraj",
     title: (
       <>
-        Zawsze stoję za Tobą <em className="text-mint-300 not-italic">murem.</em>
+        Zawsze stoję za Tobą <em className="text-rainbow-yellow not-italic">murem.</em>
       </>
     ),
     body: "Przyjazna przestrzeń dla rodzeństwa osób LGBT+. Podpowiadamy, jak zrozumieć brata lub siostrę, dać mu/jej wsparcie, a kiedy trzeba – zareagować.",
@@ -36,13 +36,13 @@ const slides: Slide[] = [
     more: { href: "/kompendium-wiedzy/", label: "Kompendium wiedzy" },
     image: photo1,
     alt: "Troje uśmiechniętych młodych ludzi – rodzeństwo obejmujące się nawzajem",
-    bg: "radial-gradient(90% 80% at 88% 100%, #34d3a0 0%, transparent 60%), linear-gradient(140deg, #1936ad 0%, #1d56f0 45%, #0ea5e9 100%)",
+    bg: "radial-gradient(90% 80% at 88% 100%, #a769ff 0%, transparent 60%), linear-gradient(140deg, #622eab 0%, #4a35b0 50%, #213eb8 100%)",
   },
   {
     label: "Zrozum",
     title: (
       <>
-        To wciąż ta sama <em className="text-mint-300 not-italic">osoba.</em>
+        To wciąż ta sama <em className="text-rainbow-blue not-italic">osoba.</em>
       </>
     ),
     body: "Nie tracisz brata ani siostry – tracisz jedynie swoje wcześniejsze wyobrażenie. Wysłuchaj, zadawaj pytania i zachowaj otwarty umysł.",
@@ -50,13 +50,13 @@ const slides: Slide[] = [
     more: { href: "/pytania/", label: "Pytania i odpowiedzi" },
     image: photo2,
     alt: "Dwóch uśmiechniętych braci – jeden siedzi, drugi opiera dłonie na jego ramionach",
-    bg: "radial-gradient(90% 80% at 88% 100%, #3374fb 0%, transparent 65%), linear-gradient(150deg, #061127 0%, #132b52 40%, #1642d6 100%)",
+    bg: "radial-gradient(90% 80% at 88% 100%, #3740c0 0%, transparent 65%), linear-gradient(150deg, #150a30 0%, #310d68 40%, #622eab 100%)",
   },
   {
     label: "Reaguj",
     title: (
       <>
-        Czyny znaczą więcej niż <em className="text-mint-300 not-italic">słowa.</em>
+        Czyny znaczą więcej niż <em className="text-rainbow-red not-italic">słowa.</em>
       </>
     ),
     body: "Przerywaj krzywdzące komentarze, edukuj innych i świeć przykładem – również w sieci. Twoje rodzeństwo to zauważy.",
@@ -65,7 +65,7 @@ const slides: Slide[] = [
     image: photo3,
     alt: "Dwie uśmiechnięte siostry – jedna siedzi na granatowym fotelu, druga obok niej",
     imageClass: "[mask-image:linear-gradient(to_right,transparent,black_16%)]",
-    bg: "radial-gradient(90% 80% at 88% 100%, #6ee7bf 0%, transparent 55%), linear-gradient(140deg, #1936ad 0%, #0e7490 60%, #059669 100%)",
+    bg: "radial-gradient(90% 80% at 88% 100%, rgb(255 105 122 / 0.55) 0%, transparent 55%), linear-gradient(140deg, #2a31a1 0%, #4f2391 55%, #7a0dc4 100%)",
   },
 ];
 
@@ -116,7 +116,7 @@ export function HomeHero() {
       ))}
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgb(6_17_39/0.35),transparent_60%)]"
+        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgb(21_10_48/0.35),transparent_60%)]"
       />
       <div aria-hidden className="grain absolute inset-0 -z-10 opacity-25 mix-blend-overlay" />
 
@@ -239,7 +239,7 @@ export function HomeHero() {
               aria-hidden={i !== active}
               priority={i === 0}
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className={`absolute right-0 bottom-0 h-auto max-h-full w-auto max-w-full origin-bottom-right drop-shadow-[0_30px_40px_rgb(6_17_39/0.35)] transition-[opacity,translate,scale] duration-[1100ms] ease-out ${
+              className={`absolute right-0 bottom-0 h-auto max-h-full w-auto max-w-full origin-bottom-right drop-shadow-[0_30px_40px_rgb(21_10_48/0.35)] transition-[opacity,translate,scale] duration-[1100ms] ease-out ${
                 s.imageClass ?? ""
               } ${
                 i === active ? "translate-x-0 scale-100 opacity-100" : "translate-x-10 scale-[0.98] opacity-0"

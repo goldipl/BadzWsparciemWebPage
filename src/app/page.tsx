@@ -158,7 +158,7 @@ export default function HomePage() {
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
           <div>
             <SectionHeading title="Czym jest coming out i czemu jest ważny?" />
-            <blockquote className="mt-8 border-l-4 border-mint-400 pl-5 text-xl font-bold text-ink-800">
+            <blockquote className="mt-8 border-l-4 border-brand-400 pl-5 text-xl font-bold text-ink-800">
               Bądź, wspieraj, ale <span className="text-gradient">niczego nie przyspieszaj!</span>
             </blockquote>
           </div>
@@ -185,7 +185,7 @@ export default function HomePage() {
       {/* STATYSTYKI */}
       <Section tone="dark">
         <div className="pointer-events-none absolute -top-40 left-1/4 size-[32rem] rounded-full bg-brand-600/30 blur-3xl" />
-        <div className="pointer-events-none absolute -right-20 -bottom-40 size-[28rem] rounded-full bg-mint-500/20 blur-3xl" />
+        <div className="pointer-events-none absolute -right-20 -bottom-40 size-[28rem] rounded-full bg-cobalt-600/30 blur-3xl" />
         <div className="relative">
           <SectionHeading title="Sytuacja osób LGBT+ w Polsce" dark>
             Twoje wsparcie naprawdę ma znaczenie. Oto, z czym na co dzień mierzą się osoby nieheteronormatywne.
@@ -194,18 +194,18 @@ export default function HomePage() {
           <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((s) => (
               <div key={s.value} className="rounded-3xl bg-white/5 p-7 ring-1 ring-white/10 backdrop-blur">
-                <p className="bg-linear-to-r from-sky-300 to-mint-300 bg-clip-text text-5xl font-extrabold tracking-tight text-transparent sm:text-6xl">
+                <p className="text-rainbow text-5xl font-black sm:text-6xl">
                   {s.value}
                 </p>
-                <p className="mt-4 leading-relaxed text-sky-100/75">{s.text}</p>
+                <p className="mt-4 leading-relaxed text-brand-100/75">{s.text}</p>
               </div>
             ))}
           </div>
 
           <div className="mt-4 grid gap-4 lg:grid-cols-2">
             <div className="flex gap-5 rounded-3xl bg-white/5 p-7 ring-1 ring-white/10">
-              <HeartPulse className="size-8 shrink-0 text-sky-300" aria-hidden />
-              <p className="leading-relaxed text-sky-100/75">
+              <HeartPulse className="size-8 shrink-0 text-rainbow-red" aria-hidden />
+              <p className="leading-relaxed text-brand-100/75">
                 Znaczna większość osób LGBT+ przejawia przynajmniej łagodne objawy depresji, a odsetek osób z poważnymi
                 objawami jest <strong className="text-white">ponad pięć razy większy</strong> niż w populacji ogólnej.
                 Przyczyny to m.in. przemoc rówieśnicza, poczucie osamotnienia, brak wsparcia społecznego i zależność od
@@ -213,8 +213,8 @@ export default function HomePage() {
               </p>
             </div>
             <div className="flex gap-5 rounded-3xl bg-white/5 p-7 ring-1 ring-white/10">
-              <ShieldCheck className="size-8 shrink-0 text-mint-300" aria-hidden />
-              <p className="leading-relaxed text-sky-100/75">
+              <ShieldCheck className="size-8 shrink-0 text-rainbow-blue" aria-hidden />
+              <p className="leading-relaxed text-brand-100/75">
                 Przemoc motywowana uprzedzeniami wobec osób LGBT+ jest{" "}
                 <strong className="text-white">wszechobecna</strong> – zarówno w sferze prywatnej, jak i publicznej.
                 Przemoc i dyskryminacja wywołują negatywne konsekwencje dla zdrowia psychicznego i fizycznego.
@@ -222,7 +222,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <p className="mt-8 text-sm text-sky-100/60 italic">
+          <p className="mt-8 text-sm text-brand-100/60 italic">
             Źródło: „Sytuacja społeczna osób LGBTA w Polsce – raport za lata 2015–2016”, Lambda Warszawa, Kampania
             Przeciw Homofobii, Fundacja Trans-Fuzja.
           </p>
@@ -252,7 +252,7 @@ export default function HomePage() {
         <div className="mt-8 flex flex-col items-start justify-between gap-6 rounded-3xl bg-ink-900 p-8 sm:flex-row sm:items-center sm:p-10">
           <div className="max-w-2xl">
             <h3 className="text-2xl text-white">Szukasz rzetelnych źródeł?</h3>
-            <p className="mt-2 leading-relaxed text-sky-100/75">
+            <p className="mt-2 leading-relaxed text-brand-100/75">
               Uważaj na treści, które powielają stereotypy. Przygotowaliśmy słowniczek, listę publikacji i kontakty do
               tęczowych organizacji. Jeśli potrzebujesz czegoś jeszcze – daj nam znać!
             </p>
@@ -278,7 +278,7 @@ export default function HomePage() {
               className="card group p-7 transition-all hover:-translate-y-1 hover:border-brand-200 hover:shadow-xl hover:shadow-brand-600/10"
             >
               <div className="flex items-center justify-between">
-                <IconBadge className="transition-colors group-hover:from-brand-500 group-hover:to-mint-500 group-hover:text-white">
+                <IconBadge className="transition-colors group-hover:from-brand-600 group-hover:to-cobalt-600 group-hover:text-white">
                   <Icon className="size-6" aria-hidden />
                 </IconBadge>
                 <span className="text-sm font-bold text-brand-200">{String(i + 1).padStart(2, "0")}</span>

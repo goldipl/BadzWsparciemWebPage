@@ -13,9 +13,9 @@ export function PageHero({
   imageAlt?: string;
 }) {
   return (
-    <section className="relative overflow-hidden bg-linear-to-br from-white via-brand-50/60 to-mint-50/60">
-      <div className="pointer-events-none absolute -top-32 -left-24 size-[28rem] rounded-full bg-sky-200/40 blur-3xl" />
-      <div className="pointer-events-none absolute -right-24 -bottom-40 size-[30rem] rounded-full bg-mint-300/25 blur-3xl" />
+    <section className="relative overflow-hidden bg-linear-to-br from-white via-brand-50/70 to-cobalt-50/60">
+      <div className="pointer-events-none absolute -top-32 -left-24 size-[28rem] rounded-full bg-brand-200/45 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 -bottom-40 size-[30rem] rounded-full bg-cobalt-200/40 blur-3xl" />
 
       <div
         className={`container-page relative grid items-center gap-10 ${
